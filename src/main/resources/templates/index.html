@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Portofolio</title>
+    <link th:href="@{/css/style.css}" rel="stylesheet" />
+</head>
+
+<body class="font-sans antialiased text-slate-800 bg-slate-50 leading-relaxed">
+
+    <header class="sticky top-0 mt-0 mr-0 ml-0 bg-linear-to-r from-emerald-400 to-sky-400 p-4 shadow-lg z-10">
+        <div class="container max-w-full">
+            <div class="flex items-center justify-between relative">
+                <div class="px-2">
+                    <a href="#home"
+                        class="text-lg font-serif font-extrabold text-white hover:text-slate-200 transition-colors duration-300 ease-in-out">
+                        Portofolio
+                    </a>
+                </div>
+                <div class="flex items-center px-2">
+                    <nav class="hidden md:flex space-x-4">
+                        <a href="#home"
+                            class="text-sm uppercase font-medium text-white hover:text-slate-200 transition-colors duration-300 ease-in-out">
+                            Home
+                        </a>
+                        <a href="#profile"
+                            class="text-sm uppercase font-medium text-white hover:text-slate-200 transition-colors duration-300 ease-in-out">
+                            Profile
+                        </a>
+                        <a href="#projects"
+                            class="text-sm uppercase font-medium text-white hover:text-slate-200 transition-colors duration-300 ease-in-out">
+                            Projects
+                        </a>
+                        <a href="#contact"
+                            class="text-sm uppercase font-medium text-white hover:text-slate-200 transition-colors duration-300 ease-in-out">
+                            Contact
+                        </a>
+                    </nav>
+                    <div class="group relative inline-block">
+                        <button id="menu-button" class="px-1 rounded-lg hover:bg-indigo-400 hover:opacity-50 md:hidden">
+                            <span class="w-7 h-1 my-1.5 block bg-indigo-500"></span>
+                            <span class="w-7 h-1 my-1 block bg-indigo-500"></span>
+                            <span class="w-7 h-1 my-1.5 block bg-indigo-500"></span>
+                        </button>
+
+                        <div
+                            class="invisible right-0 group-hover:visible opacity-0 group-hover:opacity-100 absolute mt-2 w-40 bg-white border rounded shadow-xl transition-all duration-500 ease-in-out">
+                            <a href="#" class="block p-2 hover:bg-blue-50">Menu 1</a>
+                            <a href="#" class="block p-2 hover:bg-blue-50">Menu 2</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="flex-row mx-3 md:flex max-w-max md:max-w-full lg:mx-2 md:mx-1 md:p-6 shadow-2xl p-1">
+        <div class="container max-w-full">
+            <div class="flex-row md:flex items-center">
+                <div class="flex-row p-2 pt-24 md:pt-1 md:w-1/2">
+                    <h1
+                        class="text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold bg-linear-to-r from-emerald-400 to-sky-400 bg-clip-text text-transparent leading-relaxed">
+                        Salam kenal, selamat datang!
+                    </h1>
+                    <h1 class="font-extrabold text-2xl sm:text-3xl md:text-4xl text-slate-700">
+                        Saya, Bisri Hanafi.
+                    </h1>
+                    <h2 class="text-sm text-slate-400 leading-relaxed mb-3">
+                        Java Developer | Backend Developer | Software Engineer
+                    </h2>
+                    <p class=" text-slate-600 mb-6 leading-relaxed">
+                        Saya seorang programer java yang memiliki pengalaman dalam mengembangkan aplikasi Restful API
+                        atau aplikasi berbasi Socket dengan standar ISO 8583.
+                    </p>
+                    <a href=""
+                        class="inline-block bg-emerald-400 text-white px-6 py-2 rounded-md shadow-md hover:opacity-90 hover:bg-emerald-500 transition-colors duration-300 ease-in-out">
+                        Hubungi Saya
+                    </a>
+                </div>
+                <div class="flex flex-row justify-end p-2 md:w-1/2">
+                    <img src="https://avatars.githubusercontent.com/u/12345678?v=4" alt="Hanafi Profile Picture"
+                        class="w-full md:max-w-md h-auto rounded-md mb-6 mt-4">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="profile"
+        class="flex-row mx-3 md:flex max-w-max md:max-w-3xl lg:max-w-full lg:mx-2 md:mx-auto md:mt-10 md:p-6 shadow-2xl p-1">
+        <div class="container">
+
+        </div>
+    </section>
+
+
+
+</body>
+<script>
+    const header = document.getElementById('header');
+
+    window.onscroll = function () {
+        if (window.scrollY > 50) {
+            // header.classList.remove('hidden');
+        } else {
+            // header.classList.add('hidden');
+        }
+    };
+
+</script>
+
+</html>

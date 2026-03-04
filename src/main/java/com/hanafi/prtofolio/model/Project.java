@@ -1,0 +1,11 @@
+package com.hanafi.prtofolio.model;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+
+@Data
+@AllArgsConstructor
+public class Project {
+    private String name;
+    private String techStack;
+}
